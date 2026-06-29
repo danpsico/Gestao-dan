@@ -1,0 +1,9 @@
+{
+  "short_name": "Gestão Dan",
+  "name": "Gestão Financeira Dan Psicólogo",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
